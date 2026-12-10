@@ -1,98 +1,111 @@
 <!-- Profile Header -->
-<h1 align="center">Mohammed Abulhasan</h1>
+<h1 align="center">Mohammed Abulhasan M</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&width=700&lines=Software+%26+Data+Engineer;Spring+Boot+%7C+Next.js+%7C+Flutter+%7C+PostgreSQL+%7C+Supabase;Docker+%7C+Kubernetes+%7C+AWS+%7C+DBT;I+ship+fast%2C+measure%2C+iterate." alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Software+Engineer+%26+Data+Analyst;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Spring+Boot;SQL+Star+Schema+%7C+dbt+%7C+DuckDB+%7C+Snowflake+%7C+Power+BI;Building+AI-Enabled+%26+Data-Driven+Products" alt="Mohammed Abulhasan typing banner" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/abulhasan-18?tab=repositories"><img src="https://img.shields.io/badge/Code-On%20GitHub-111827" /></a>
-  <a href="https://www.linkedin.com/in/mohammed-abulhasan-256767235/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2" /></a>
-  <a href="mailto:mdyahasan18@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-0f766e" /></a>
-  <img src="https://komarev.com/ghpvc/?username=abulhasan-18&label=Views&color=555" alt="profile views" />
+  <a href="https://abulhasan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-abulhasan--portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/abulhasan-18?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30%2B%20Public-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
+  <a href="https://www.linkedin.com/in/mohammed-abulhasan-256767235/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mdyahasan18@gmail.com"><img src="https://img.shields.io/badge/Email-mdyahasan18%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=abulhasan-18&label=Views&color=1E293B&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-### ⚡ About
-I build **clean, production-ready** apps across web, mobile, and backend.
+### ⚡ About Me
 
-- **Spring Boot + WebSockets** for real-time code execution  
-- **Next.js (App Router)** frontends with crisp UI/UX  
-- **Supabase/PostgreSQL + DBT** for data workflows  
-- **Docker → Kubernetes** with ingress/Helm + CI/CD
+I'm a **Software Engineer & Data Analyst** with **2+ years of production experience** bridging full-stack software engineering, data modeling, and business analytics.
+
+- **Build Apps:** Production cross-platform mobile apps (**Flutter**) and modern web platforms (**Next.js**, **TypeScript**, **Java Spring Boot**).
+- **Model Data:** Relational schemas, dimensional **Star Schemas** (`Fact` / `Dim` tables), and **dbt + DuckDB / Snowflake** pipelines.
+- **Ship AI & Tooling:** Tool-calling AI agents, multi-model LLM workflows (Gemini / Groq), automated eval suites, and privacy-first web utilities.
+- **Drive Decisions:** Telemetry dashboards in **Power BI** & **Tableau**, BRDs, and infrastructure cost optimization.
 
 ---
 
 ### 🧰 Tech Stack
-**Backend:** Java 17, Spring Boot (REST/WebSocket), Maven  
-**Frontend:** Next.js (TS), React, Tailwind, Framer Motion  
-**Mobile:** Flutter (GetX), Material 3  
-**Data:** PostgreSQL, Supabase, SQL, DBT, Iceberg/Snowflake (basics)  
-**Infra:** Docker, Kubernetes (Ingress/Helm), Nginx, CI/CD  
-**Cloud:** AWS (S3, Lambda, Step Functions, EventBridge, Glue)
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Frontend & Mobile** | Next.js (App Router), React, TypeScript, Tailwind CSS, Flutter & Dart (Material 3) |
+| **Backend & APIs** | Java, Spring Boot (REST, Security, STOMP WebSockets), Node.js, Flask, Supabase (Auth, Postgres, RLS) |
+| **Data & Analytics** | SQL (PostgreSQL, MySQL), Star Schema Modeling, dbt, DuckDB, Snowflake, Python (Pandas), Power BI (DAX), Tableau |
+| **AI & Automation** | Google Gemini, Groq LPUs, Tool-Calling Agents, Automated Evals, Python Crawlers & ETL |
+| **Infra & DevOps** | Docker, Docker Compose, Kubernetes, Vercel, GitHub Actions |
 
 ---
 
-### 🚀 What I’m building
-- **Online Compiler** — Next.js + Spring WebSocket terminal, multi-lang exec, prompt detection  
-- **Tamil Calendar App** — SSG routes per date, Tamil/Gregorian mapping, OG meta, themeable UI  
-- **Portfolio** — Aesthetic, fast, hover-polished sections with App Router + Tailwind
+### 🚀 Featured Repositories
+
+#### 🤖 AI, Full-Stack & Web Apps
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **Pressella Inbound** | Autonomous Inbound PR Advisor & Media Angle Generator with brand guardrails, tool-calling lead qualification, and an automated eval suite (`TypeScript`). | [Repo](https://github.com/abulhasan-18/pressella-inbound) |
+| **PR Media Intelligence** | Executive media monitoring tool with sentiment gauges, talking-point audits, PDF export, and multi-model failover across Groq LPUs & Google Gemini (`TypeScript`). | [Repo](https://github.com/abulhasan-18/pr-media-intelligence) |
+| **WNG Leads API & Planner** | GTA real estate leads REST API with deduplication (`Next.js`, `Supabase`) paired with a showing-day planner app. | [Leads API](https://github.com/abulhasan-18/wng-leads-api) · [Planner](https://github.com/abulhasan-18/wng-showing-day-planner) · [Live](https://wng-showing-day-planner.vercel.app) |
+| **InstaClean** | Privacy-first, zero-storage web app to mass unlike Instagram posts/reels from official Meta JSON exports (`Next.js`, `Tailwind`). | [Repo](https://github.com/abulhasan-18/instaclean) · [Live](https://instaclean-nine.vercel.app) |
+| **Watch Party** ⭐ 12 | Real-time synchronized YouTube Watch Party rooms with live chat (`Next.js`, `TypeScript`). | [Repo](https://github.com/abulhasan-18/Watch-party) · [Live](https://watch-party-delta.vercel.app) |
+| **Abulhasan Portfolio** ⭐ 16 | Personal portfolio showcasing full-stack engineering, Star Schema modeling, and BI case studies (`Next.js`, `TypeScript`). | [Repo](https://github.com/abulhasan-18/Abulhasan-portfolio) · [Live](https://abulhasan-portfolio.vercel.app) |
+| **Job Tracker & Resume Hub** | PostgreSQL-backed job application tracker (Excel export, no-delete policy) & multi-role resume manager (`Next.js`). | [Job Tracker](https://github.com/abulhasan-18/job-tracker) · [Resume Hub](https://github.com/abulhasan-18/resume-hub) |
+| **Random Color Generator** ⭐ 13 | Accessible zero-dependency Next.js color generator with keyboard shortcuts & one-click HEX/RGB copy. | [Repo](https://github.com/abulhasan-18/Random-color-generator-next-js) · [Live](https://random-color-generator-next-js.vercel.app/) |
+
+#### 🗄️ Data Engineering, dbt & SQL
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **dbt E-Commerce Mart** | Local-first `dbt` + `DuckDB` analytics warehouse (`staging → intermediate → marts`) with data tests, incremental fact tables, and SCD snapshots. | [Repo](https://github.com/abulhasan-18/dbt-ecommerce-mart) |
+| **Python Learning dbt** ⭐ 7 | Hands-on `dbt` demos covering models, seeds, tests, macros, lineage, and cloud warehouse wiring. | [Repo](https://github.com/abulhasan-18/Python-learning-dbt) |
+| **SQL Problem Solving** ⭐ 16 | Structured Easy, Intermediate & Hard SQL challenges with schemas, sample inserts, and query solutions. | [Repo](https://github.com/abulhasan-18/Sql-problem-solving) |
+| **Spotify Data Analysis** ⭐ 14 | End-to-end Spotify API ingestion pipeline cleaned with Pandas and loaded into MySQL for SQL analysis. | [Repo](https://github.com/abulhasan-18/Spotify-data-analysis) |
+| **SEO Website Crawler** | Lightweight Python crawler auditing URL lists and exporting structured SEO metrics to CSV. | [Repo](https://github.com/abulhasan-18/website-crawlers) |
+
+#### 📱 Mobile (Flutter) & ⚙️ Backend (Java / Spring Boot)
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **AI Expense & Budget Tracker** | Flutter + Supabase app featuring receipt OCR scanning, smart expense categorization, budget alerts, and analytics. | [Repo](https://github.com/abulhasan-18/budget-padmanaban-ai-expense-tracker) |
+| **Mobile Calculator App** ⭐ 16 | Open-source Flutter Material 3 scientific & daily calculator with history, memory keys, DEG/RAD, and expression parser. | [Repo](https://github.com/abulhasan-18/Mobile-calculator-app) |
+| **Spring Boot + Postgres in Docker** ⭐ 12 | Dockerized Spring Boot CRUD application with PostgreSQL, Spring Data JPA, and Docker Compose orchestration. | [Repo](https://github.com/abulhasan-18/Springboot-postgress-in-docker) |
+| **Workforce Manager** | Secure Employee Management Portal built with Spring Boot, Spring Security, and MySQL. | [Repo](https://github.com/abulhasan-18/workforce-manager) |
+| **Java Problem Solving** ⭐ 12 | Core Java logic-building and real-world problem-solving examples. | [Repo](https://github.com/abulhasan-18/Java-problem-solving) |
 
 ---
 
-### 📌 Featured Repos
-> Pin these for top visibility.
+### 🎓 Education & Certifications
 
-- 🧭 **[Portfolio (Next.js, TS)](https://github.com/abulhasan-18/abulhasan-portfolio)** — my personal site, animations, dark/light
-- 🐘 **[Springboot + Postgres + Docker](https://github.com/abulhasan-18/springboot-postgress-in-docker)** — CRUD, Dockerized JDK & DB, ready to ship
-- 🎨 **[Random Color Generator (Next.js)](https://github.com/abulhasan-18/random-color-generator-next-js)** — copy HEX/RGB, responsive UI polish
-- 📱 **[Mobile Calculator (Flutter)](https://github.com/abulhasan-18/mobile-calculator-app)** — Material 3, history, scientific mode
-- 🧩 **[SQL Problem Solving](https://github.com/abulhasan-18/sql-problem-solving)** — Easy → medium → hard sets with schema + answer SQL
-- 🎧 **[Spotify Data Analysis (Python + MySQL)](https://github.com/abulhasan-18/spotify-data-analysis)** — API ingestion, Pandas, SQL
+- **Master of Computer Applications (MCA)** — Jain University *(2024 – 2026)*
+- **B.Sc. Computer Science** — Islamiah College (Autonomous) *(CGPA: 7.89 / 10)*
+- **Certifications:** SQL Intermediate & SQL Basics (HackerRank) · Business Analysis Fundamentals · Full Stack Development
 
 ---
 
-### 📝 Latest Blog Posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+### 📊 GitHub Stats
 
-> This section auto-updates daily from your RSS feed. Add your blog URL in the workflow.
-
----
-
-### 📊 Stats (because why not)
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abulhasan-18&show_icons=true&theme=dark&hide_border=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=abulhasan-18&theme=dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abulhasan-18&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=abulhasan-18&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 <p align="center">
-  <img height="120" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abulhasan-18&layout=compact&theme=dark&hide_border=true" />
+  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abulhasan-18&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+<p align="center">
+  <a href="https://github.com/abulhasan-18">
+    <img src="https://github-profile-trophy.vercel.app/?username=abulhasan-18&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+  </a>
 </p>
 
 ---
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-
----
-
-### 🧪 Recent Wins
-- Migrated to **Spring WebSocket + STOMP** (more reliable than netty-socketio)  
-- K8s exposure **NodePort → Ingress** (cleaner networking + TLS)  
-- **Prompt detection** for C input (`scanf/getchar/gets`)  
-- Modularized Flutter quiz app with **review/summary flows**
-
----
-
-
-
-### 🗣️ Contact
-**Email:** mdyahasan18@gmail.com
-**LinkedIn:** https://www.linkedin.com/in/mohammed-abulhasan-256767235/  
-**Portfolio:** https://abulhasan-portfolio.vercel.app/
-
----
+### 🗣️ Connect With Me
 
 <p align="center">
-  <sub>Built with ❤️ — strong typing, fewer deps, more shipping.</sub>
+  <a href="https://abulhasan-portfolio.vercel.app/">🌐 Portfolio</a> •
+  <a href="https://www.linkedin.com/in/mohammed-abulhasan-256767235/">💼 LinkedIn</a> •
+  <a href="mailto:mdyahasan18@gmail.com">📧 Email</a> •
+  <a href="https://github.com/abulhasan-18?tab=repositories">💻 All Repositories</a>
+</p>
+
+<p align="center">
+  <sub>Built with focus — clean architecture, strong data models, and fast shipping.</sub>
 </p>
