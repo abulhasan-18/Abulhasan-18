@@ -2,7 +2,7 @@
 <h1 align="center">Mohammed Abulhasan M</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Software+Engineer+%26+Data+Analyst;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Spring+Boot;SQL+Star+Schema+%7C+dbt+%7C+DuckDB+%7C+Snowflake+%7C+Power+BI;Building+AI-Enabled+%26+Data-Driven+Products" alt="Mohammed Abulhasan typing banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Software+%26+Data+Engineer;Azure+ADF+%7C+ADLS+%7C+Snowflake+%7C+dbt+%7C+Airflow;Java+%7C+Spring+Boot+%7C+Next.js+%7C+Flutter+%7C+Supabase;SQL+%7C+Oracle+%7C+PostgreSQL+%7C+Power+BI" alt="Mohammed Abulhasan typing banner" />
 </p>
 
 <p align="center">
@@ -17,12 +17,11 @@
 
 ### ⚡ About Me
 
-I'm a **Software Engineer & Data Analyst** with **2+ years of production experience** bridging full-stack software engineering, data modeling, and business analytics.
+I'm a **Software & Data Engineer** with **3+ years of cross-functional experience** across software development, data engineering, and data analytics (**CloudPixels Pvt. Ltd.**).
 
-- **Build Apps:** Production cross-platform mobile apps (**Flutter**) and modern web platforms (**Next.js**, **TypeScript**, **Java Spring Boot**).
-- **Model Data:** Relational schemas, dimensional **Star Schemas** (`Fact` / `Dim` tables), and **dbt + DuckDB / Snowflake** pipelines.
-- **Ship AI & Tooling:** Tool-calling AI agents, multi-model LLM workflows (Gemini / Groq), automated eval suites, and privacy-first web utilities.
-- **Drive Decisions:** Telemetry dashboards in **Power BI** & **Tableau**, BRDs, and infrastructure cost optimization.
+- **Modernize Data Platforms:** Migrate legacy **Informatica** workflows & **PL/SQL** scripts to **Snowflake** using **dbt** & **Airflow**, build **Azure Data Factory (ADF)** + **ADLS** pipelines (with **Terraform** & **Azure Key Vault**), and implement **Audit Balance Control (ABC)** & Oracle-vs-Snowflake validation frameworks.
+- **Build Full-Stack & Mobile Apps:** Production **Java / Spring Boot** (REST, WebSockets), **Next.js / TypeScript**, **Flutter** (Android & iOS), and **Supabase** applications, leveraging AI-assisted development to accelerate delivery.
+- **Analyze & Visualize:** Application telemetry, user engagement, page-level traffic analysis, and interactive **SQL** & **Power BI** dashboards.
 
 ---
 
@@ -30,11 +29,12 @@ I'm a **Software Engineer & Data Analyst** with **2+ years of production experie
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Frontend & Mobile** | Next.js (App Router), React, TypeScript, Tailwind CSS, Flutter & Dart (Material 3) |
-| **Backend & APIs** | Java, Spring Boot (REST, Security, STOMP WebSockets), Node.js, Flask, Supabase (Auth, Postgres, RLS) |
-| **Data & Analytics** | SQL (PostgreSQL, MySQL), Star Schema Modeling, dbt, DuckDB, Snowflake, Python (Pandas), Power BI (DAX), Tableau |
-| **AI & Automation** | Google Gemini, Groq LPUs, Tool-Calling Agents, Automated Evals, Python Crawlers & ETL |
-| **Infra & DevOps** | Docker, Docker Compose, Kubernetes, Vercel, GitHub Actions |
+| **Programming** | Java, Python, Dart, JavaScript, TypeScript, SQL, PL/SQL |
+| **Data Engineering** | Microsoft Azure (ADLS, ADF, Azure Key Vault), Snowflake, dbt, Airflow, DuckDB, SFTP, Terraform, Informatica Migration |
+| **Backend & Databases** | Spring Boot (REST APIs, Security, WebSockets), Node.js, Flask, Oracle Database, PostgreSQL, MySQL, Supabase |
+| **Web & Mobile** | Next.js (App Router), React, HTML, CSS, Tailwind CSS, Flutter (Android & iOS) |
+| **Data Analytics & BI** | Power BI, Data Visualization, Dashboard Development, KPI Reporting, Star Schema Modeling |
+| **AI, Tools & DevOps** | Google Gemini, Groq LPUs, Tool-Calling Agents, Git, Docker, Kubernetes, CI/CD, Vercel |
 
 ---
 
@@ -72,11 +72,11 @@ I'm a **Software Engineer & Data Analyst** with **2+ years of production experie
 
 ---
 
-### 🎓 Education & Certifications
+### 🎓 Education & Training
 
-- **Master of Computer Applications (MCA)** — Jain University *(2024 – 2026)*
-- **B.Sc. Computer Science** — Islamiah College (Autonomous) *(CGPA: 7.89 / 10)*
-- **Certifications:** SQL Intermediate & SQL Basics (HackerRank) · Business Analysis Fundamentals · Full Stack Development
+- **Master of Computer Applications (MCA)** — Jain University *(2026 · CGPA: 7.03)*
+- **B.Sc. Computer Science** — Islamiah College (Autonomous) *(2022 · CGPA: 7.03)*
+- **Full Stack Development Program** — SmartCliff Learning Solutions *(HTML, CSS, JavaScript, Java, Spring Boot, Oracle Database)*
 
 ---
 
