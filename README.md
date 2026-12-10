@@ -78,8 +78,11 @@ I'm a **Software & Data Engineer** with **3+ years of cross-functional experienc
 - **B.Sc. Computer Science** — Islamiah College (Autonomous), Thiruvalluvar University *(Jun 2019 – Apr 2022 · CGPA: 7.03)*
 - **SQL (Advanced) Certificate** — HackerRank *(Issued Aug 2025 · Credential ID: `09b010e117a9`)*
 - **Supabase for Flutter Developers** — Udemy *(Issued Jul 2026 · Credential ID: `UC-abef5e91-5dbc-407a-9c64-46ab1bcbbcce`)*
+- **SQL (Intermediate) Skill Certification** — HackerRank *(Issued Mar 2025)*
+- **SQL Basics Skill Certification** — HackerRank *(Issued Jan 2025)*
 - **SQL and Relational Databases 101 (`DB0101EN`)** — IBM Skills Network *(Cognitive Class)*
-- **Full Stack Development Program** — SmartCliff Learning Solutions *(HTML, CSS, JavaScript, Java, Spring Boot, Oracle Database)*
+- **Business Analysis Fundamentals** — Udemy *(2024)*
+- **Full Stack Development Program** — SmartCliff Learning Solutions *(2023 · HTML, CSS, JavaScript, Java, Spring Boot, Oracle Database)*
 
 ---
 
