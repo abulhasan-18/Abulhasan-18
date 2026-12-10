@@ -9,7 +9,7 @@
   <a href="https://abulhasan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-abulhasan--portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/abulhasan-18?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30%2B%20Public-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
   <a href="https://www.linkedin.com/in/mohammed-abulhasan-256767235/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mdyahasan18@gmail.com"><img src="https://img.shields.io/badge/Email-mdyahasan18%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:mohd.abulhasan.farmanulla@gmail.com"><img src="https://img.shields.io/badge/Email-mohd.abulhasan.farmanulla%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=abulhasan-18&label=Views&color=1E293B&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -83,15 +83,15 @@ I'm a **Software Engineer & Data Analyst** with **2+ years of production experie
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abulhasan-18&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=abulhasan-18&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=abulhasan-18&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 <p align="center">
-  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abulhasan-18&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="145" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=abulhasan-18&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 <p align="center">
   <a href="https://github.com/abulhasan-18">
-    <img src="https://github-profile-trophy.vercel.app/?username=abulhasan-18&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+    <img src="https://github-profile-trophy-eight.vercel.app/?username=abulhasan-18&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
   </a>
 </p>
 
@@ -102,7 +102,7 @@ I'm a **Software Engineer & Data Analyst** with **2+ years of production experie
 <p align="center">
   <a href="https://abulhasan-portfolio.vercel.app/">🌐 Portfolio</a> •
   <a href="https://www.linkedin.com/in/mohammed-abulhasan-256767235/">💼 LinkedIn</a> •
-  <a href="mailto:mdyahasan18@gmail.com">📧 Email</a> •
+  <a href="mailto:mohd.abulhasan.farmanulla@gmail.com">📧 mohd.abulhasan.farmanulla@gmail.com</a> •
   <a href="https://github.com/abulhasan-18?tab=repositories">💻 All Repositories</a>
 </p>
 
