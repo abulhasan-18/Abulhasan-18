@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://abulhasan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-abulhasan--portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/abulhasan-18?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30%2B%20Public-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
-  <a href="https://www.linkedin.com/in/mohammed-abulhasan-256767235/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mohammed-abulhasan-m-256767235"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mohd.abulhasan.farmanulla@gmail.com"><img src="https://img.shields.io/badge/Email-mohd.abulhasan.farmanulla%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=abulhasan-18&label=Views&color=1E293B&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -19,7 +19,7 @@
 
 I'm a **Software & Data Engineer** with **3+ years of cross-functional experience** across software development, data engineering, and data analytics (**CloudPixels Pvt. Ltd.**).
 
-- **Modernize Data Platforms:** Migrate legacy **Informatica** workflows & **PL/SQL** scripts to **Snowflake** using **dbt** & **Airflow**, build **Azure Data Factory (ADF)** + **ADLS** pipelines (with **Terraform** & **Azure Key Vault**), and implement **Audit Balance Control (ABC)** & Oracle-vs-Snowflake validation frameworks.
+- **Modernize Data Platforms:** Migrate legacy **Informatica** workflows & **PL/SQL** scripts to **Snowflake** using **dbt** & **Airflow**, build **Azure Data Factory (ADF)** + **ADLS** pipelines (SAP & SFTP ingestion, **Terraform**, **Azure Key Vault**), and implement **Audit Balance Control (ABC)** & Oracle-vs-Snowflake validation frameworks.
 - **Build Full-Stack & Mobile Apps:** Production **Java / Spring Boot** (REST, WebSockets), **Next.js / TypeScript**, **Flutter** (Android & iOS), and **Supabase** applications, leveraging AI-assisted development to accelerate delivery.
 - **Analyze & Visualize:** Application telemetry, user engagement, page-level traffic analysis, and interactive **SQL** & **Power BI** dashboards.
 
@@ -72,10 +72,13 @@ I'm a **Software & Data Engineer** with **3+ years of cross-functional experienc
 
 ---
 
-### 🎓 Education & Training
+### 🎓 Education & Certifications
 
-- **Master of Computer Applications (MCA)** — Jain University *(2026 · CGPA: 7.03)*
-- **B.Sc. Computer Science** — Islamiah College (Autonomous) *(2022 · CGPA: 7.03)*
+- **Master of Computer Applications (MCA)** — Jain (Deemed-to-be University) *(Jun 2024 – Oct 2026 · CGPA: 7.03)*
+- **B.Sc. Computer Science** — Islamiah College (Autonomous), Thiruvalluvar University *(Jun 2019 – Apr 2022 · CGPA: 7.03)*
+- **SQL (Advanced) Certificate** — HackerRank *(Issued Aug 2025 · Credential ID: `09b010e117a9`)*
+- **Supabase for Flutter Developers** — Udemy *(Issued Jul 2026 · Credential ID: `UC-abef5e91-5dbc-407a-9c64-46ab1bcbbcce`)*
+- **SQL and Relational Databases 101 (`DB0101EN`)** — IBM Skills Network *(Cognitive Class)*
 - **Full Stack Development Program** — SmartCliff Learning Solutions *(HTML, CSS, JavaScript, Java, Spring Boot, Oracle Database)*
 
 ---
@@ -101,7 +104,7 @@ I'm a **Software & Data Engineer** with **3+ years of cross-functional experienc
 
 <p align="center">
   <a href="https://abulhasan-portfolio.vercel.app/">🌐 Portfolio</a> •
-  <a href="https://www.linkedin.com/in/mohammed-abulhasan-256767235/">💼 LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/mohammed-abulhasan-m-256767235">💼 LinkedIn</a> •
   <a href="mailto:mohd.abulhasan.farmanulla@gmail.com">📧 mohd.abulhasan.farmanulla@gmail.com</a> •
   <a href="https://github.com/abulhasan-18?tab=repositories">💻 All Repositories</a>
 </p>
